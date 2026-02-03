@@ -53,7 +53,6 @@ You can deploy the build output from the `dist` folder to any static hosting ser
 - `supabase/` - Database migrations
 
 ## How It Works
-
 Idea2App lets you generate a fully functional website or prototype by simply entering a prompt describing your app idea. The built-in AI analyzes your prompt, extracts features, and automatically generates code for the frontend, backend, database, tests, and deployment configuration. You can preview the generated app live, customize features, and export the code for deployment.
 
 ### Workflow
