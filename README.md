@@ -20,7 +20,7 @@ This project is a web application built with React, TypeScript, Vite, and Tailwi
 ### Installation
 1. Clone the repository:
    ```sh
-   git clone https://github.com/your-username/Idea2App.git
+   git clone https://github.com/BaseerAhmedTahir/Idea2App.git
    cd Idea2App
    ```
 2. Install dependencies:
@@ -29,7 +29,8 @@ This project is a web application built with React, TypeScript, Vite, and Tailwi
    # or
    yarn install
    ```
-3. Start the development server:
+3. Copy `.env.example` to `.env.local` and enter your Supabase project URL and public anon key. Apply the SQL migration in `supabase/migrations/` to your project. Never place service-role or private AI provider keys in Vite environment variables; they are exposed to the browser.
+4. Start the development server:
    ```sh
    npm run dev
    # or
